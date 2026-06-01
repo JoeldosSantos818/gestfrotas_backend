@@ -122,3 +122,21 @@ STATICFILES_DIRS = [
     os.path.join(BASE_DIR, 'gestfrotas_app/static'),
 ]
 
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
+
+SITE_ID = 4
+
+EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+EMAIL_HOST = "smtp.seuprovedor.com"
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER = "teu_email"
+EMAIL_HOST_PASSWORD = "tua_senha"
+
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = 'index'  # Página inicial após login
+LOGOUT_REDIRECT_URL = 'login'  # Página após logout
+
